@@ -1,0 +1,11 @@
+CXX = g++
+CXXFLAGS = -Wall -std=c++11
+TARGET = Calculator
+SOURCE = main.cpp addition.cpp substraction.cpp division.cpp multiplication.cpp
+
+$(TARGET): $(SOURCES)
+	$(CXX) $(CXXFLASGS) -O $(TARGET) $(SOURCE)
+clean:
+	rm -f $(TARGET)
+
+PHONY: clean
